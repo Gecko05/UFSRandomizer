@@ -1,4 +1,6 @@
-# bun-react-tailwind-template
+# UFS Randomizer
+
+A random setup generator for the board game *Under Falling Skies*. See `CLAUDE.md` for how it works.
 
 To install dependencies:
 
