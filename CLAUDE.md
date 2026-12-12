@@ -68,8 +68,7 @@ Setup shape (`Setup` in `src/randomizer/setup.ts`):
 
 ## Architecture
 
-- `src/index.ts` — Bun server. Serves `index.html` for all routes. The `/api/hello`
-  routes are leftovers from the template.
+- `src/index.ts` — Bun server. Serves `index.html` for all routes.
 - `src/index.html` → `src/frontend.tsx` → `src/App.tsx` — the React app. Bun bundles
   it through the HTML import.
 - `build.ts` — production bundle of `src/**/*.html` into `dist/`.
